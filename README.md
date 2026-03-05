@@ -24,22 +24,3 @@ Ce dépôt contient une **implémentation complète, propre et optimisée** du T
 
 **Résultats obtenus** :  
 **F1-score = 0.98+** | **ROC-AUC = 0.99+** → parmi les meilleurs possibles sur ce dataset !
-
-## Fichiers du dépôt
-
-| Fichier | Description |
-|-------|-------------|
-| `Random_Forest_TP_BreastCancer_Completed.ipynb` | Notebook Jupyter complet (exécutable en 1 clic sur Colab) |
-| `rapport.tex` | Rapport LaTeX source (propre, avec sections, figures, références) |
-| `rapport.pdf` | Rapport compilé (prêt à envoyer) |
-| `requirements.txt` | Dépendances exactes |
-| `figures/` | Toutes les visualisations générées |
-
-## Lancer le projet en quelques cliques
-
-Clique simplement sur le badge Colab en haut → tout s’exécute automatiquement :
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TON_PSEUDO/TP-Random-Forest-Breast-Cancer/blob/main/Random_Forest_TP_BreastCancer_Completed.ipynb)
-
-Aucun téléchargement, aucune installation nécessaire !
-
